@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "orca-cognitive-engine",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-26",
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": ["AppRunner"]
+    }
+  ],
+  "worker_loaders": [
+    {
+      "binding": "LOADER"
+    }
+  ],
+  "vectorize": [
+    {
+      "binding": "VECTORIZE_HUMEM",
+      "index_name": "humem-semantic-index"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
